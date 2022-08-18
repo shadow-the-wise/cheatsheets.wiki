@@ -16,4 +16,4 @@
 
 `? <Object>` -- Shows more information (doc) about an object, or method
 
-`show-source` -- Shows source for a object or method
+`show-source <Object>` -- Shows source for a object or method
