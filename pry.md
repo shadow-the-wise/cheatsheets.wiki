@@ -17,3 +17,5 @@
 `? <Object>` -- Shows more information (doc) about an object, or method
 
 `show-source <Object>` -- Shows source for a object or method
+
+`ri <Object>` -- Shows (doc) about objects, methods, classes and modules
