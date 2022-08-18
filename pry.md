@@ -1,3 +1,5 @@
-step     - moves to the next item from the binding
-next     - when going down the descendant tree next jumps out to the next step
-continue - carry on completely
+`next` -- execute next line
+
+`step` -- step into next function call
+
+`continue` -- continue through stack
